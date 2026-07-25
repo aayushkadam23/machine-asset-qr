@@ -9,7 +9,7 @@ import json, os, qrcode
 from qrcode.constants import ERROR_CORRECT_M
 
 # ---- EDIT THIS after you create your GitHub Pages site ----
-BASE_URL = "https://YOUR_USERNAME.github.io/YOUR_REPO_NAME"
+BASE_URL = "https://aayushkadam23.github.io/machine-asset-qr/"
 # -------------------------------------------------------------
 
 OUT_DIR = "qr_codes"
