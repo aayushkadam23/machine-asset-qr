@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Machine Asset Info</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#ffffff; --accent:#2563eb; --accent-dark:#1d4ed8;
+    --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --good:#16a34a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+    background:linear-gradient(180deg,#0f172a 0%,#1e293b 220px,#f1f5f9 220px);
+    min-height:100vh; padding:24px 16px 60px;
+  }
+  .wrap{max-width:520px;margin:0 auto;}
+  .header{color:#fff; padding:8px 4px 20px;}
+  .header .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#93c5fd;font-weight:600;}
+  .header h1{font-size:22px;margin:6px 0 0;font-weight:700;}
+  .card{
+    background:var(--card); border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,.15);
+    padding:22px; margin-top:8px;
+  }
+  .id-badge{
+    display:block; background:#eff6ff; color:var(--accent-dark); font-weight:800;
+    font-size:22px; letter-spacing:.03em; padding:10px 16px; border-radius:10px;
+    margin-bottom:14px; border:2px solid #bfdbfe; text-align:center;
+  }
+  .asset-banner{
+    background:linear-gradient(135deg,#f59e0b,#d97706); color:#fff; border-radius:12px;
+    padding:14px 16px; margin-bottom:16px; box-shadow:0 6px 16px rgba(217,119,6,.35);
+  }
+  .asset-banner .label{
+    font-size:11px; text-transform:uppercase; letter-spacing:.08em; font-weight:700;
+    opacity:.9; margin-bottom:2px;
+  }
+  .asset-banner .value{
+    font-size:26px; font-weight:800; letter-spacing:.02em;
+  }
+  .class-badge{
+    display:inline-block; font-weight:700; font-size:12px; padding:5px 10px; border-radius:8px;
+    margin-left:8px; background:#fef3c7; color:#92400e;
+  }
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px 16px; margin-top:16px;}
+  .field{border-top:1px solid var(--border); padding-top:10px;}
+  .field .label{font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); font-weight:600;}
+  .field .value{font-size:15px; color:var(--text); margin-top:3px; font-weight:600; word-break:break-word;}
+  .full{grid-column:1 / -1;}
+  .status{
+    display:flex; align-items:center; gap:8px; margin-top:18px; padding:10px 14px;
+    background:#f0fdf4; border:1px solid #bbf7d0; border-radius:10px; color:#166534; font-size:13px; font-weight:600;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--good);}
+  .sub-assets{
+    margin-top:20px; padding:16px; border-radius:14px;
+    background:#faf5ff; border:2px solid #d8b4fe;
+  }
+  .sub-assets h3{
+    font-size:15px; font-weight:800; color:#6b21a8; margin:0 0 12px;
+    text-transform:uppercase; letter-spacing:.04em;
+  }
+  .sub-item{
+    background:#ffffff; border:1px solid #e9d5ff; border-radius:10px;
+    padding:12px 14px; margin-bottom:10px; box-shadow:0 2px 6px rgba(107,33,168,.06);
+  }
+  .sub-item:last-child{margin-bottom:0;}
+  .sub-item .name{font-weight:700; font-size:16px; color:#581c87;}
+  .sub-item .meta{font-size:13px; color:var(--muted); margin-top:3px;}
+  .error{color:#b91c1c; background:#fef2f2; border:1px solid #fecaca; padding:16px; border-radius:12px; font-size:14px;}
+  .loading{color:var(--muted); text-align:center; padding:40px 0;}
+  footer{text-align:center; color:#94a3b8; font-size:11px; margin-top:22px;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="tag">Asset Management System</div>
+      <h1>Machine Info</h1>
+    </div>
+    <div class="card" id="card">
+      <div class="loading">Loading machine data…</div>
+    </div>
+    <footer>Scan verified &middot; Data as of last sync</footer>
+  </div>
+
+<script>
+async function loadAsset(){
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get('id');
+  const card = document.getElementById('card');
+
+  if(!id){
+    card.innerHTML = '<div class="error">No machine ID provided in the link.</div>';
+    return;
+  }
+
+  try{
+    const res = await fetch('data.json');
+    const data = await res.json();
+    const m = data[id];
+
+    if(!m){
+      card.innerHTML = '<div class="error">No record found for machine ID "'+ id +'".</div>';
+      return;
+    }
+
+    card.innerHTML = `
+      <div class="asset-banner">
+        <div class="label">Asset No.</div>
+        <div class="value">${m.asset_no || 'Not Assigned'}</div>
+      </div>
+      <span class="id-badge">${m.machine_id || id}</span>
+      ${m.classification ? `<span class="class-badge">Class ${m.classification}</span>` : ''}
+      <div class="grid">
+        <div class="field full">
+          <div class="label">Machine Name</div>
+          <div class="value">${m.machine_name || '—'}</div>
+        </div>
+        ${m.plant ? `
+        <div class="field full">
+          <div class="label">Plant</div>
+          <div class="value">${m.plant}</div>
+        </div>` : ''}
+        <div class="field">
+          <div class="label">Make</div>
+          <div class="value">${m.machine_make || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Model</div>
+          <div class="value">${m.model || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Machine Sr. No.</div>
+          <div class="value">${m.machine_sr_no || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Year of Mfg</div>
+          <div class="value">${m.year_of_mfg || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Location</div>
+          <div class="value">${m.location || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Circle No</div>
+          <div class="value">${m.circle_no || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Power Rating</div>
+          <div class="value">${m.power_rating ? m.power_rating + ' kW' : '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Cost Centre</div>
+          <div class="value">${m.cost_centre || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">Running Shift</div>
+          <div class="value">${m.running_shift || '—'}</div>
+        </div>
+        <div class="field">
+          <div class="label">FAR Cost Centre</div>
+          <div class="value">${m.far_data_cost_centre || '—'}</div>
+        </div>
+        <div class="field full">
+          <div class="label">Remark</div>
+          <div class="value">${m.remark || 'None'}</div>
+        </div>
+      </div>
+      ${(m.sub_assets && m.sub_assets.length) ? `
+      <div class="sub-assets">
+        <h3>Sub-Assets (${m.sub_assets.length})</h3>
+        ${m.sub_assets.map(sa => `
+          <div class="sub-item">
+            <div class="name">${sa.name || '—'}</div>
+            <div class="meta">${sa.sub_asset_no ? 'Asset No: ' + sa.sub_asset_no : ''}${sa.remark ? (sa.sub_asset_no ? ' &middot; ' : '') + sa.remark : ''}</div>
+          </div>
+        `).join('')}
+      </div>` : ''}
+      <div class="status"><span class="dot"></span> Verified asset record</div>
+    `;
+  }catch(err){
+    card.innerHTML = '<div class="error">Could not load asset database. Check your connection and try again.</div>';
+  }
+}
+loadAsset();
+</script>
+</body>
+</html>
