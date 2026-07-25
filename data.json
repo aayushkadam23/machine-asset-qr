@@ -561,7 +561,11 @@
     "asset_no": 300175,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC013": {
     "sr_no": 2,
@@ -581,7 +585,11 @@
     "asset_no": 300094,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC070": {
     "sr_no": 3,
@@ -601,7 +609,11 @@
     "asset_no": 302704,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      }
+    ]
   },
   "P2-CNC085": {
     "sr_no": 4,
@@ -621,7 +633,26 @@
     "asset_no": 300430,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      },
+      {
+        "name": "Chip Conveyor"
+      },
+      {
+        "name": "Mist Collector"
+      },
+      {
+        "name": "Burr Trolley"
+      }
+    ]
   },
   "P2-CNC086": {
     "sr_no": 5,
@@ -641,7 +672,23 @@
     "asset_no": 300431,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chip Conveyor"
+      },
+      {
+        "name": "Mist Collector"
+      },
+      {
+        "name": "Burr Trolley"
+      }
+    ]
   },
   "P2-CNC087": {
     "sr_no": 6,
@@ -661,7 +708,20 @@
     "asset_no": 300432,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Chiller Unit"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC093": {
     "sr_no": 7,
@@ -681,7 +741,14 @@
     "asset_no": 300576,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC097": {
     "sr_no": 8,
@@ -701,7 +768,20 @@
     "asset_no": 300715,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Coolant Tank"
+      },
+      {
+        "name": "Chip Conveyor"
+      },
+      {
+        "name": "Mist Collector"
+      }
+    ]
   },
   "P2-CNC098": {
     "sr_no": 9,
@@ -721,7 +801,23 @@
     "asset_no": 300711,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Coolant Tank"
+      },
+      {
+        "name": "Chip Conveyor"
+      },
+      {
+        "name": "Mist Collector"
+      }
+    ]
   },
   "P2-CNC113": {
     "sr_no": 10,
@@ -741,7 +837,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNG011": {
     "sr_no": 11,
@@ -761,7 +861,17 @@
     "asset_no": 300433,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Job Conveyor"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Coolant Tank"
+      }
+    ]
   },
   "P2-CNG014": {
     "sr_no": 12,
@@ -781,7 +891,11 @@
     "asset_no": 300436,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNG015": {
     "sr_no": 13,
@@ -801,7 +915,20 @@
     "asset_no": 300530,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Spindle Cooling Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Stabilizer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNG020": {
     "sr_no": 14,
@@ -901,7 +1028,11 @@
     "asset_no": 300608,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-LMM001": {
     "sr_no": 19,
@@ -921,7 +1052,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Temprature Indicator"
+      }
+    ]
   },
   "P2-SGR005": {
     "sr_no": 20,
@@ -1021,7 +1156,20 @@
     "asset_no": 300194,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Lubrication Unit"
+      },
+      {
+        "name": "Hydraulic Tank"
+      },
+      {
+        "name": "Temperature Indicator"
+      }
+    ]
   },
   "P2-CNC054": {
     "sr_no": 25,
@@ -1041,7 +1189,11 @@
     "asset_no": 300071,
     "far_data_cost_centre": 264313,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC063": {
     "sr_no": 26,
@@ -1061,7 +1213,20 @@
     "asset_no": 300074,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Stacker Belt 1-2-3-4"
+      },
+      {
+        "name": "Coolant Tank"
+      },
+      {
+        "name": "Burr Conveyor"
+      }
+    ]
   },
   "P2-CNC064": {
     "sr_no": 27,
@@ -1081,7 +1246,14 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Chip Conveyor"
+      }
+    ]
   },
   "P2-CNC075": {
     "sr_no": 28,
@@ -1101,7 +1273,26 @@
     "asset_no": 300083,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Coolant Tank"
+      },
+      {
+        "name": "Hydraulic Tank"
+      },
+      {
+        "name": "Chip Conveyor"
+      },
+      {
+        "name": "Burr Trolley"
+      }
+    ]
   },
   "P2-CNC092": {
     "sr_no": 29,
@@ -1121,7 +1312,14 @@
     "asset_no": 300717,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNG004": {
     "sr_no": 30,
@@ -1261,7 +1459,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-ASM04": {
     "sr_no": 37,
@@ -1301,7 +1503,11 @@
     "asset_no": 300044,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC077": {
     "sr_no": 39,
@@ -1321,7 +1527,11 @@
     "asset_no": 300033,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC089": {
     "sr_no": 40,
@@ -1341,7 +1551,20 @@
     "asset_no": 300396,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC090": {
     "sr_no": 41,
@@ -1361,7 +1584,20 @@
     "asset_no": 300540,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC091": {
     "sr_no": 42,
@@ -1381,7 +1617,20 @@
     "asset_no": 300543,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC094": {
     "sr_no": 43,
@@ -1401,7 +1650,17 @@
     "asset_no": 300575,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC095": {
     "sr_no": 44,
@@ -1421,7 +1680,20 @@
     "asset_no": 300586,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC096": {
     "sr_no": 45,
@@ -1441,7 +1713,20 @@
     "asset_no": 300587,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC099": {
     "sr_no": 46,
@@ -1501,7 +1786,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC129": {
     "sr_no": 49,
@@ -1521,7 +1819,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC130": {
     "sr_no": 50,
@@ -1541,7 +1852,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNG005": {
     "sr_no": 51,
@@ -1561,7 +1885,14 @@
     "asset_no": 300036,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Coolant Tank"
+      }
+    ]
   },
   "P2-CNG007": {
     "sr_no": 52,
@@ -1581,7 +1912,14 @@
     "asset_no": 300039,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Coolant Tank"
+      }
+    ]
   },
   "P2-CNG010": {
     "sr_no": 53,
@@ -1601,7 +1939,11 @@
     "asset_no": 300061,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Oil Indicator"
+      }
+    ]
   },
   "P2-CNG016": {
     "sr_no": 54,
@@ -1621,7 +1963,11 @@
     "asset_no": 300420,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CPM001": {
     "sr_no": 55,
@@ -1641,7 +1987,11 @@
     "asset_no": 300046,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-DDG002": {
     "sr_no": 56,
@@ -1661,7 +2011,11 @@
     "asset_no": 300045,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Coolant Tank"
+      }
+    ]
   },
   "P2-DDG003": {
     "sr_no": 57,
@@ -1801,7 +2155,14 @@
     "asset_no": 300360,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Oil Filter"
+      },
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-HON007": {
     "sr_no": 64,
@@ -1901,7 +2262,11 @@
     "asset_no": 300170,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC009": {
     "sr_no": 69,
@@ -1921,7 +2286,11 @@
     "asset_no": 300173,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC032": {
     "sr_no": 70,
@@ -1941,7 +2310,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC038": {
     "sr_no": 71,
@@ -1961,7 +2334,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC039": {
     "sr_no": 72,
@@ -1981,7 +2358,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC058": {
     "sr_no": 73,
@@ -2001,7 +2382,11 @@
     "asset_no": 300115,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC061": {
     "sr_no": 74,
@@ -2021,7 +2406,11 @@
     "asset_no": 300117,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-DRL006": {
     "sr_no": 75,
@@ -2101,7 +2490,14 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC037": {
     "sr_no": 79,
@@ -2121,7 +2517,14 @@
     "asset_no": 300172,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC045": {
     "sr_no": 80,
@@ -2141,7 +2544,14 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC072": {
     "sr_no": 81,
@@ -2161,7 +2571,17 @@
     "asset_no": 300048,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC079": {
     "sr_no": 82,
@@ -2181,7 +2601,14 @@
     "asset_no": 300226,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC101": {
     "sr_no": 83,
@@ -2201,7 +2628,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC102": {
     "sr_no": 84,
@@ -2221,7 +2658,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC103": {
     "sr_no": 85,
@@ -2241,7 +2688,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC105": {
     "sr_no": 86,
@@ -2261,7 +2718,17 @@
     "asset_no": 300780,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC107": {
     "sr_no": 87,
@@ -2281,7 +2748,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-LMM005": {
     "sr_no": 88,
@@ -2361,7 +2838,17 @@
     "asset_no": 300154,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Hydraulic Pressure Unit"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC078": {
     "sr_no": 92,
@@ -2381,7 +2868,14 @@
     "asset_no": 300225,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bowl Feeder"
+      },
+      {
+        "name": "Robot"
+      }
+    ]
   },
   "P2-CNC080": {
     "sr_no": 93,
@@ -2401,7 +2895,11 @@
     "asset_no": 300151,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bowl Feeder"
+      }
+    ]
   },
   "P2-CNC081": {
     "sr_no": 94,
@@ -2421,7 +2919,11 @@
     "asset_no": 300151,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bowl Feeder"
+      }
+    ]
   },
   "P2-CNC111": {
     "sr_no": 95,
@@ -2441,7 +2943,14 @@
     "asset_no": 300827,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bowl Feeder"
+      },
+      {
+        "name": "Robot"
+      }
+    ]
   },
   "P2-CRT004": {
     "sr_no": 96,
@@ -2661,7 +3170,11 @@
     "asset_no": 300132,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Chip Conveyor"
+      }
+    ]
   },
   "P2-VMC011": {
     "sr_no": 107,
@@ -2681,7 +3194,11 @@
     "asset_no": 300237,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Chip Conveyor"
+      }
+    ]
   },
   "P2-ADL005": {
     "sr_no": 108,
@@ -2741,7 +3258,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC019": {
     "sr_no": 111,
@@ -2761,7 +3282,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC121": {
     "sr_no": 112,
@@ -2881,7 +3406,11 @@
     "asset_no": 300435,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Coolant Tank"
+      }
+    ]
   },
   "P2-DRL001": {
     "sr_no": 118,
@@ -3101,7 +3630,11 @@
     "asset_no": 300272,
     "far_data_cost_centre": 264313,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-ULC007": {
     "sr_no": 129,
@@ -3161,7 +3694,17 @@
     "asset_no": 300742,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Oil Indicator"
+      }
+    ]
   },
   "P2-CNC050": {
     "sr_no": 132,
@@ -3181,7 +3724,11 @@
     "asset_no": 300035,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC065": {
     "sr_no": 133,
@@ -3201,7 +3748,11 @@
     "asset_no": 300052,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC066": {
     "sr_no": 134,
@@ -3221,7 +3772,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC071": {
     "sr_no": 135,
@@ -3241,7 +3796,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC082": {
     "sr_no": 136,
@@ -3261,7 +3820,11 @@
     "asset_no": 300066,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC083": {
     "sr_no": 137,
@@ -3281,7 +3844,11 @@
     "asset_no": 300066,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-CNC115": {
     "sr_no": 138,
@@ -3301,7 +3868,11 @@
     "asset_no": 300894,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "None"
+      }
+    ]
   },
   "P2-ASM02": {
     "sr_no": 139,
@@ -3321,7 +3892,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-ASM03": {
     "sr_no": 140,
@@ -3341,7 +3916,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-ASM05": {
     "sr_no": 141,
@@ -3361,7 +3940,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-AWM003": {
     "sr_no": 142,
@@ -3461,7 +4044,17 @@
     "asset_no": 300366,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Conveyor"
+      },
+      {
+        "name": "Fume Starter"
+      }
+    ]
   },
   "P2-CNC021": {
     "sr_no": 147,
@@ -3481,7 +4074,11 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC076": {
     "sr_no": 148,
@@ -3521,7 +4118,14 @@
     "asset_no": 300394,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC100": {
     "sr_no": 150,
@@ -3541,7 +4145,17 @@
     "asset_no": 300605,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC106": {
     "sr_no": 151,
@@ -3561,7 +4175,17 @@
     "asset_no": 300776,
     "far_data_cost_centre": 264312,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC112": {
     "sr_no": 152,
@@ -3581,7 +4205,17 @@
     "asset_no": 300858,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC114": {
     "sr_no": 153,
@@ -3621,7 +4255,14 @@
     "asset_no": 300921,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC117": {
     "sr_no": 155,
@@ -3641,7 +4282,14 @@
     "asset_no": 300922,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC118": {
     "sr_no": 156,
@@ -3661,7 +4309,14 @@
     "asset_no": 300926,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC119": {
     "sr_no": 157,
@@ -3681,7 +4336,14 @@
     "asset_no": 300927,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Chiller Unit"
+      }
+    ]
   },
   "P2-CNC120": {
     "sr_no": 158,
@@ -3701,7 +4363,20 @@
     "asset_no": 300923,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      },
+      {
+        "name": "Part Conveyor"
+      }
+    ]
   },
   "P2-CNC122": {
     "sr_no": 159,
@@ -3741,7 +4416,14 @@
     "asset_no": 302753,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      }
+    ]
   },
   "P2-CNC124": {
     "sr_no": 161,
@@ -3781,7 +4463,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Lubrication Unit"
+      }
+    ]
   },
   "P2-CNC126": {
     "sr_no": 163,
@@ -3841,7 +4536,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC132": {
     "sr_no": 166,
@@ -3861,7 +4566,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC133": {
     "sr_no": 167,
@@ -3881,7 +4596,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC134": {
     "sr_no": 168,
@@ -3901,7 +4626,17 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "High Pressure Unit"
+      }
+    ]
   },
   "P2-CNC135": {
     "sr_no": 169,
@@ -3921,7 +4656,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Lubrication Unit"
+      }
+    ]
   },
   "P2-CNC136": {
     "sr_no": 170,
@@ -3941,7 +4689,20 @@
     "asset_no": "",
     "far_data_cost_centre": "",
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Bar Feeder"
+      },
+      {
+        "name": "Transformer"
+      },
+      {
+        "name": "Part Conveyor"
+      },
+      {
+        "name": "Lubrication Unit"
+      }
+    ]
   },
   "P2-CNG019": {
     "sr_no": 171,
@@ -3961,7 +4722,17 @@
     "asset_no": 300886,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Robot"
+      },
+      {
+        "name": "Chiller Unit"
+      },
+      {
+        "name": "Fume Starter"
+      }
+    ]
   },
   "P2-CNG021": {
     "sr_no": 172,
@@ -3981,7 +4752,17 @@
     "asset_no": 300879,
     "far_data_cost_centre": 264352,
     "plant": "Machine Shop (P2)",
-    "sub_assets": []
+    "sub_assets": [
+      {
+        "name": "Coolant Tank"
+      },
+      {
+        "name": "Chiller Unit"
+      },
+      {
+        "name": "Fume Starter"
+      }
+    ]
   },
   "P2-CNG022": {
     "sr_no": 173,
